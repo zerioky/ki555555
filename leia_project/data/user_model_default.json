@@ -1,0 +1,226 @@
+{
+  "message_count": 21,
+  "total_words": 93,
+  "philosophical_hits": 5,
+  "affective_hits": 0,
+  "domain_scores": {
+    "philosophie": 0.1225,
+    "littérature": 0.0,
+    "sciences": 0.0,
+    "psychologie": 0.0,
+    "art": 0.0,
+    "histoire": 0.0
+  },
+  "question_style_scores": {
+    "socratique": 0.0,
+    "direct": 0.3063,
+    "rhétorique": 0.0,
+    "exploratoire": 0.0
+  },
+  "rapport_score": 0.3,
+  "challenge_count": 0,
+  "question_count": 16,
+  "personal_count": 0,
+  "vocab_level": 0.4594,
+  "dominant_domain": "philosophie",
+  "question_style": "direct",
+  "preferred_length": "short",
+  "vocab_seen": {
+    "penses": 7,
+    "descartes": 7,
+    "qu'est": 5,
+    "conscience": 5,
+    "sens": 4,
+    "bonjour": 2,
+    "coucou": 1,
+    "salut": 1,
+    "leia": 1
+  },
+  "history": [
+    {
+      "wc": 2,
+      "phi": 0,
+      "aff": 0,
+      "is_q": false,
+      "ts": 1779742355.163104
+    },
+    {
+      "wc": 2,
+      "phi": 0,
+      "aff": 0,
+      "is_q": false,
+      "ts": 1779742382.237698
+    },
+    {
+      "wc": 5,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743248.5296156
+    },
+    {
+      "wc": 4,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743258.4161615
+    },
+    {
+      "wc": 7,
+      "phi": 1,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743270.473148
+    },
+    {
+      "wc": 5,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743441.4471521
+    },
+    {
+      "wc": 4,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743451.242847
+    },
+    {
+      "wc": 7,
+      "phi": 1,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743459.790906
+    },
+    {
+      "wc": 5,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743631.413657
+    },
+    {
+      "wc": 4,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743645.587753
+    },
+    {
+      "wc": 7,
+      "phi": 1,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779743662.809427
+    },
+    {
+      "wc": 5,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779744361.0197895
+    },
+    {
+      "wc": 4,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779744372.181185
+    },
+    {
+      "wc": 7,
+      "phi": 1,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779744384.221088
+    },
+    {
+      "wc": 1,
+      "phi": 0,
+      "aff": 0,
+      "is_q": false,
+      "ts": 1779754105.4154918
+    },
+    {
+      "wc": 5,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779754116.2276523
+    },
+    {
+      "wc": 7,
+      "phi": 1,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779754142.9286082
+    },
+    {
+      "wc": 1,
+      "phi": 0,
+      "aff": 0,
+      "is_q": false,
+      "ts": 1779754360.6940327
+    },
+    {
+      "wc": 5,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779754377.7440486
+    },
+    {
+      "wc": 5,
+      "phi": 0,
+      "aff": 0,
+      "is_q": true,
+      "ts": 1779754432.5000155
+    }
+  ],
+  "affect_window": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "length_window": [
+    2,
+    2,
+    5,
+    4,
+    7,
+    5,
+    4,
+    7,
+    5,
+    4,
+    7,
+    5,
+    4,
+    7,
+    1,
+    5,
+    7,
+    1,
+    5,
+    5
+  ],
+  "timestamp": 1779754432.5004933
+}

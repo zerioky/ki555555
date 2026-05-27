@@ -1,0 +1,33 @@
+{
+  "champ_emotionnel": {
+    "valence": 0.0,
+    "arousal": 0.2557,
+    "tension": 0.0,
+    "resonance": 0.0,
+    "ouverture": 0.6,
+    "fatigue": 0.0,
+    "tonalite": "neutre"
+  },
+  "activations_associatives": {},
+  "attracteurs": {},
+  "profondeurs": {
+    "salut": 0.5500000000000002,
+    "leia": 0.5500000000000002
+  },
+  "pression": {
+    "total": 0.0017,
+    "tension_non_resolue": 0.0,
+    "impulsion_conceptuelle": 0.0069,
+    "charge_relationnelle": 0.0,
+    "curiosite_active": 0.0,
+    "momentum_expressif": 0.0
+  },
+  "themes_obsedants": {
+    "salut": 21,
+    "leia": 21
+  },
+  "questions_flottantes": [],
+  "n_perceptions": 2,
+  "n_lectures": 0,
+  "cycle_count": 46
+}
